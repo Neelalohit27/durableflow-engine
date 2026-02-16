@@ -55,6 +55,7 @@ This guarantees:
 💠Deterministic replay
 
 💠Unique identification of each step
+
 ---
 
 ## 🔄 Loop Handling
@@ -124,6 +125,7 @@ SUCCESS steps are skipped
 IN_PROGRESS steps are re-executed safely
 
 This guarantees exactly-once execution semantics.
+
 ---
 
 ## ▶ How to Run the Project
@@ -148,6 +150,7 @@ Open a terminal in the project root directory and run:
 ```
 
 Restart normally to observe resume behavior.
+
 ---
 
 ## ⭐ Bonus Implementations
@@ -163,6 +166,8 @@ Restart normally to observe resume behavior.
 💠Graceful connection pool shutdown
 
 💠Fat runnable JAR packaging
+
+---
 
 ## 🏁 Conclusion
 
